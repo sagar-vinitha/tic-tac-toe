@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Decorations -->
+    <div class="circle circle-one"></div>
+    <div class="circle circle-two"></div>
+
+    <main class="game-container">
+
+        <div class="game-card">
+
+            <p class="project-number">03</p>
+
+            <h1>Tic-Tac-Toe</h1>
+
+            <p class="subtitle">
+                A modern interactive Tic-Tac-Toe game built with
+                HTML, CSS & JavaScript.
+            </p>
+
+            <!-- Game Mode -->
+            <div class="mode-container">
+                <button class="mode-btn active" id="playerMode">
+                    👥 Two Players
+                </button>
+
+                <button class="mode-btn" id="aiMode">
+                    🤖 Play AI
+                </button>
+            </div>
+
+            <!-- Score -->
+            <div class="score-board">
+
+                <div class="score">
+                    <span>Player X</span>
+                    <strong id="scoreX">0</strong>
+                </div>
+
+                <div class="score">
+                    <span>Draw</span>
+                    <strong id="scoreDraw">0</strong>
+                </div>
+
+                <div class="score">
+                    <span>Player O</span>
+                    <strong id="scoreO">0</strong>
+                </div>
+
+            </div>
+
+            <!-- Turn -->
+            <div class="status" id="status">
+                Player X's Turn
+            </div>
+
+            <!-- Board -->
+            <div class="board" id="board">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+            </div>
+
+            <!-- Result -->
+            <div class="result" id="result"></div>
+
+            <!-- Restart -->
+            <button class="restart-btn" id="restart">
+                ↻ Restart Game
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
